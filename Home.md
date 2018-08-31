@@ -1,0 +1,15 @@
+Welcome to the Lifting wiki!
+
+The lifting reading group will meet on Wednesday 9/5, 14:00–16:00, room 146.
+
+The current talk schedule is:
+
+1.  [Arkadev Chattopadhyay, Michal Koucky, Bruno Loff, and Sagnik Mukhopadhyay, Composition and Simulation Theorems via Pseudo-random Properties](https://eccc.weizmann.ac.il/report/2017/014/), Arkadev. This is a follow-up work on [Mika Göös, Toniann Pitassi, and Thomas Watson, Deterministic Communication vs. Partition Number](https://eccc.weizmann.ac.il/report/2015/050/), itself a follow-up work on [Ran Raz and Pierre McKenzie, Separation of the monotone NC hierarchy](http://www.wisdom.weizmann.ac.il/~ranraz/publications/Pmonotone.ps). See also [Xiaodi Wu, Penghui Yao, and Henry Yuen, Raz-McKenzie simulation with the inner product gadget](https://eccc.weizmann.ac.il/report/2017/010/).
+
+1. [Mika Göös, Shachar Lovett, Raghu Meka, Thomas Watson, and David Zuckerman, Rectangles Are Nonnegative Juntas](https://eccc.weizmann.ac.il/report/2014/147/), Or.
+
+1. [Mika Göös, Toniann Pitassi, and Thomas Watson, Query-to-Communication Lifting for BPP](https://eccc.weizmann.ac.il/report/2017/053/), Sajin.
+
+1. [Mika Göös, Rahul Jain, and Thomas Watson, Extension Complexity of Independent Set Polytopes](https://eccc.weizmann.ac.il/report/2016/070/), Robert.
+
+1. [James R. Lee, Prasad Raghavendra, and David Steurer, Lower bounds on the size of semidefinite programming relaxations](https://arxiv.org/abs/1411.6317), Prasad?.
