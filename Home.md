@@ -1,6 +1,6 @@
 Welcome to the Lifting wiki!
 
-The lifting reading group will meet on Wednesday 9/5, 14:00–16:00, room 146.
+The lifting reading group will meet on Wednesday 9/5, 14:30–16:30, room 116.
 
 The current talk schedule is:
 
