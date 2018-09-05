@@ -10,6 +10,6 @@ The current talk schedule is:
 
 1. [Mika Göös, Toniann Pitassi, and Thomas Watson, Query-to-Communication Lifting for BPP](https://eccc.weizmann.ac.il/report/2017/053/), Sajin.
 
-1. [Pravesh K. Kothari, Raghu Meka, Prasad Raghavendra] Approximating Rectangles by Juntas and Weakly-Exponential Lower Bounds for LP Relaxations of CSPs, Robert.
+1. [Pravesh K. Kothari, Raghu Meka, Prasad Raghavendra Approximating Rectangles by Juntas and Weakly-Exponential Lower Bounds for LP Relaxations of CSPs](https://arxiv.org/abs/1610.02704), Robert.
 
 1. [James R. Lee, Prasad Raghavendra, and David Steurer, Lower bounds on the size of semidefinite programming relaxations](https://arxiv.org/abs/1411.6317), Prasad?.
