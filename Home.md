@@ -20,3 +20,4 @@ The current talk schedule is:
 
 1. Friday, 11/2, 14:00–16:00, room 116: [James R. Lee, Prasad Raghavendra, and David Steurer, Lower bounds on the size of semidefinite programming relaxations](https://arxiv.org/abs/1411.6317), Prasad.
 
+1. Friday, 11/8, 14:00–16:00, room 116: [Susanna F. de Rezende, Jakob Nordström, and Marc Vinyals, How Limited Interaction Hinders Real Communication (and What It Means for Proof and Circuit Complexity)](https://ieeexplore.ieee.org/document/7782943), Susanna.
