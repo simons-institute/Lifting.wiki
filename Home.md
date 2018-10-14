@@ -16,6 +16,8 @@ The current talk schedule is:
 
 1. Friday, 10/12, 14:00–16:00, room 116: [Pravesh K. Kothari, Raghu Meka, Prasad Raghavendra, Approximating Rectangles by Juntas and Weakly-Exponential Lower Bounds for LP Relaxations of CSPs](https://arxiv.org/abs/1610.02704), Robert. This is an improvement on the earlier paper [Approximate Constraint Satisfaction Requires Large LP Relaxations by Chan, Lee, Raghavendra and Steurer](https://arxiv.org/abs/1309.0563).
 
+1. Friday, 10/19, 14:00–16:00, room 116: Proof of the decomposition theorem from the paper discussed in the preceding week (Robert).
+
 1. Friday, 10/26, 14:00–16:00, room 116: [Hamed Hatami, Kaave Hosseini, and Shachar Lovett, Structure of protocols for XOR functions](https://eccc.weizmann.ac.il//report/2016/044/), Hamed.
 
 1. Friday, 11/2, 14:00–16:00, room 116: [James R. Lee, Prasad Raghavendra, and David Steurer, Lower bounds on the size of semidefinite programming relaxations](https://arxiv.org/abs/1411.6317), Prasad.
