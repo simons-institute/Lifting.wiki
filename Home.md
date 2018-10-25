@@ -20,10 +20,12 @@ The current talk schedule is:
 
 1. Friday, 10/26, 14:00–16:00, room 116: [Hamed Hatami, Kaave Hosseini, and Shachar Lovett, Structure of protocols for XOR functions](https://eccc.weizmann.ac.il//report/2016/044/), Hamed.
 
-1. Friday, 11/2, 14:00–16:00, room 116: [James R. Lee, Prasad Raghavendra, and David Steurer, Lower bounds on the size of semidefinite programming relaxations](https://arxiv.org/abs/1411.6317), Prasad.
+1. Friday, 11/2, 14:00–16:00, room 116: [Sasha Sherstov, The Pattern Matrix Method](https://arxiv.org/abs/0906.4291), Sajin.
 
 1. Friday, 11/9, 14:00–16:00, room 116: [Susanna F. de Rezende, Jakob Nordström, and Marc Vinyals, How Limited Interaction Hinders Real Communication (and What It Means for Proof and Circuit Complexity)](https://ieeexplore.ieee.org/document/7782943), Susanna.
 
 1. Friday, 11/16, 14:00–16:00, room 116: [Arkadev Chattopadhyay, Michal Koucky, Bruno Loff, Sagnik Mukhopadhyay, Simulation Beats Richness: New Data-Structure Lower Bounds](https://eccc.weizmann.ac.il/report/2017/170/), Arkadev.
 
 1. Friday, 11/30 14:00–16:00, room 116: [Ankit Garg, Mika Göös, Pritish Kamath, Dmitry Sokolov, Monotone Circuit Lower Bounds from Resolution](https://eccc.weizmann.ac.il/report/2017/175/), Dmitry.
+
+1. At some future point: [James R. Lee, Prasad Raghavendra, and David Steurer, Lower bounds on the size of semidefinite programming relaxations](https://arxiv.org/abs/1411.6317), Prasad.
