@@ -24,6 +24,6 @@ The current talk schedule is:
 
 1. Friday, 11/9, 14:00–16:00, room 116: [Susanna F. de Rezende, Jakob Nordström, and Marc Vinyals, How Limited Interaction Hinders Real Communication (and What It Means for Proof and Circuit Complexity)](https://ieeexplore.ieee.org/document/7782943), Susanna.
 
-1. Friday, 11/16, 14:00–16:00, room 116: [Arkadev Chattopadhyay, Nikhil Mande, Suhail Sherif, The Log-Approximate-Rank Conjecture is False](https://eccc.weizmann.ac.il/report/2018/176/), Arkadev.
+1. Thursday, 11/15, 10:30–12:30, auditorium: [Arkadev Chattopadhyay, Nikhil Mande, Suhail Sherif, The Log-Approximate-Rank Conjecture is False](https://eccc.weizmann.ac.il/report/2018/176/), Arkadev.
 
 1. Friday, 11/30 14:00–16:00, room 116: [Ankit Garg, Mika Göös, Pritish Kamath, Dmitry Sokolov, Monotone Circuit Lower Bounds from Resolution](https://eccc.weizmann.ac.il/report/2017/175/), Dmitry.
